@@ -11,4 +11,4 @@ Si su empresa busca incorporar un perfil Junior con experiencia práctica en la 
 
 * **LinkedIn:** https://www.linkedin.com/in/jorge-luis-bazan-manrique-390b6663
 * **Email:** jorgebazan@hotmail.com
-* **GitHub:** @JorgeBazanM
+* **GitHub:** https://github.com/JorgeBazanM/JorgeBazanM
